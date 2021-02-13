@@ -14,7 +14,7 @@ Abre Instagram en tu móvil y Facebook en tu ordenador (puedes abrirlo en tu mó
 [Cómo conectar Instagram a Facebook](https://youtu.be/-KVI9e8peUY)
 
 ## 2. Cómo conectar Instagram a Twitter
-Siguiendo este paso, lo que publiques en Instagram, se publicará en  Twitter (con foto incluída).
+**Siguiendo este paso, lo que publiques en Instagram, se publicará en  Twitter (con foto incluída).**
 Si sincronizas Instagram con Twitter (tal y como hemos hecho en el paso 1. con facebook), aparecerá tal que así publicado en Twitter:
 ![twitter_nova](twitter_nova.png)
 
