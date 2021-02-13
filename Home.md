@@ -20,8 +20,10 @@ Si sincronizas Instagram con Twitter (tal y como hemos hecho en el paso 1. con f
 
 Como queremos que se vea la foto y no un link de ella, tenemos que hacer lo siguiente:
 
-Ve a esta web: https://ifttt.com/applets/aVxGRrtD y vuelve a este tutorial tras
-seguir las instrucciones de este video:
+Ve a esta web: 
+https://ifttt.com/applets/aVxGRrtD 
+
+y vuelve a este tutorial trasseguir las instrucciones de este video:
 
 [Conectar IFTTT twiter instagram](https://youtu.be/TG-JvbMMItk)
 
@@ -41,4 +43,4 @@ NOTA PIE DE PÁGINA:
 
 Asegúrate de que cuando publiques desde instagram, los "checks" estén en azul/ON publicar también Facebook y Twitter tal y como muestra  la siguiente imagen:
 
-![checks_publicar.](checks_publicar..png)
+![checks_publicar.](checks_publicar.jpg)
