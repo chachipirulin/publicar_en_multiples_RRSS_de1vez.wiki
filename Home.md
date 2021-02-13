@@ -33,7 +33,7 @@ Esto es porque IFTTT tarde al menos unos minutos en traducir ese enlace a foto. 
 
 A mí me ha tardado algo menos de cinco minutos como puedes ver (flecha roja en la foto).
 ![5minutos](5minutos.png)
-Y ya estaría! Algo no funciona? algo no es correcto? escríbeme a telegram o whatsapp al 644277210 o email a xirimiris@protonmail.com
+**Y ya estaría! Algo no funciona? algo no es correcto? escríbeme a telegram o whatsapp al 644277210 o email a xirimiris@protonmail.com**
 
 Un abrazo,
 
@@ -43,4 +43,4 @@ NOTA PIE DE PÁGINA:
 
 Asegúrate de que cuando publiques desde instagram, los "checks" estén en azul/ON publicar también Facebook y Twitter tal y como muestra  la siguiente imagen:
 
-![checks_publicar.](checks_publicar.jpg)
+![checks_publicar.jpg](checks_publicar.jpg)
