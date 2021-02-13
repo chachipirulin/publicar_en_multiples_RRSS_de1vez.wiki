@@ -1,5 +1,6 @@
 # Cómo publicar en Facebook en Twitter y en Instagram a la vez
 ![3grandes_small.png](3grandes_small.png)
+![](https://github.com/chachipirulin/publicar_en_multiples_RRSS_de1vez/blob/main/FOTOS_/3grandes_small.png)
 
 ### Requisitos:
 * Tener cuenta en Instagram
