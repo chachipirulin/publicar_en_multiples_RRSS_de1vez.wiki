@@ -9,7 +9,8 @@
 ## 1. Conectar Instagram a Facebook
 
 Abre Instagram en tu móvil y Facebook en tu ordenador (puedes abrirlo en tu móvil, pero a mí así me es más cómodo) y sigue los pasos en este vídeo:
-[Vídeo:  Conectar Instagram a Facebook](https://youtu.be/-KVI9e8peUY)
+
+[Cómo conectar Instagram a Facebook](https://youtu.be/-KVI9e8peUY)
 
 ## EN CONSTRUCCION 2. Conectar Instagram a Twitter 
 Conecta las fotos de Instagram con twittter a través de IFFT
