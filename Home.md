@@ -1,5 +1,4 @@
 # Cómo publicar en Facebook en Twitter y en Instagram a la vez
-Sobran razones y palabras para explicar por qué es necesario que un negocio tenga presencia en todas las RRSS, así que al grano con el tutorial.
 
 ### Requisitos:
 * Tener cuenta en Instagram
@@ -14,7 +13,7 @@ Abre Instagram en tu móvil y sigue los pasos en este vídeo:
 
 ## 2. Conecta las fotos de Instagram con twittter a través de IFFT
 Si publicas ahora algo en Instagram, aparecerá tal que así publicado en Twitter:
-
+![twitter_nova](twitter_nova.png)
 
 Como queremos que se vea la foto y no un link de ella, tenemos que hacer lo siguiente:
 Ve a esta web: https://ifttt.com/applets/AUkTWRJp-instagram-twitter?term=twitter
