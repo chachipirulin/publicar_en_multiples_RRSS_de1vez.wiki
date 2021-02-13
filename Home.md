@@ -1,4 +1,5 @@
 # Cómo publicar en Facebook en Twitter y en Instagram a la vez
+![3grandes_small.png](3grandes_small.png)
 
 ### Requisitos:
 * Tener cuenta en Instagram
