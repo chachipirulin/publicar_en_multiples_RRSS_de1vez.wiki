@@ -22,6 +22,7 @@ Como queremos que se vea la foto y no un link de ella, tenemos que hacer lo sigu
 
 Ve a esta web: https://ifttt.com/applets/aVxGRrtD y vuelve a este tutorial tras
 seguir las instrucciones de este video:
-[Conectar IFTTT twiter instagram]https://youtu.be/TG-JvbMMItk
+
+[Conectar IFTTT twiter instagram](https://youtu.be/TG-JvbMMItk)
 
 **Bien, si ahora publicas en Instagram, aún no se ve en Twitter la foto que hayas publicado**, si no un enlace. Esto es porque IFTTT tarde al menos una hora en traducir ese enlace a foto. Si quieres, vuelve a mirar tu Twitter dentro de un rato para ver si el enlace "se ha convertido" en imagen.
