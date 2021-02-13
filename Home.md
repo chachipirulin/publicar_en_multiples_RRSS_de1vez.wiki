@@ -6,12 +6,13 @@
 * Tener cuenta en Twitter
 * Tener cuenta en IFFT (si no la tienes, hazte cuenta ahora en https://ifttt.com/home)
 
-## 1. Conectar Instagram a Twitter
+## 1. Conectar Instagram a Facebook
 
-Abre Instagram en tu móvil y sigue los pasos en este vídeo:
+Abre Instagram en tu móvil y Facebook en tu ordenador (puedes abrirlo en tu móvil, pero a mí así me es más cómodo) y sigue los pasos en este vídeo:
+[Vídeo:  Conectar Instagram a Facebook](https://youtu.be/-KVI9e8peUY)
 
-
-## 2. Conecta las fotos de Instagram con twittter a través de IFFT
+## EN CONSTRUCCION 2. Conectar Instagram a Twitter 
+Conecta las fotos de Instagram con twittter a través de IFFT
 Si publicas ahora algo en Instagram, aparecerá tal que así publicado en Twitter:
 ![twitter_nova](twitter_nova.png)
 
